@@ -1,0 +1,27 @@
+{
+  "name": "@aprimediet/self-taught",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Self-learning skill generator — reads your project, generates agentskills.io-compatible skills, and keeps them updated.",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "prompts": [
+      "./prompts"
+    ],
+    "skills": []
+  },
+  "files": [
+    "*.ts",
+    "prompts/**",
+    "README.md",
+    "docs/**"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
